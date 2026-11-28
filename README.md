@@ -1,238 +1,239 @@
 <div align="center">
 
-<!-- Animated Typing Hero -->
-<a href="https://ripanpramanik.vercel.app">
-<img
-src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&height=48&lines=Hi%2C+I'm+Ripan+Pramanick;Full-Stack+Developer+%7C+Founder+at+Devora+Labs;Building+Modern+SaaS+%26+Developer+Tools"
-alt="Ripan Pramanick — Full-Stack Developer & Founder at Devora Labs"
-/>
-</a>
+<!-- HERO SECTION -->
+<br />
+
+<h3>DEVORA LABS &nbsp;·&nbsp; FOUNDER &amp; FULL-STACK ENGINEER</h3>
 
 <h1>Ripan Pramanick</h1>
 
+<a href="https://ripanpramanik.vercel.app">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&multiline=false&width=720&height=42&lines=Full-Stack+Developer+%26+Founder+at+Devora+Labs;Building+Scalable+SaaS+Products+%26+Developer+Tools;Crafting+Modern%2C+Privacy-First+Web+Experiences"
+    alt="Full-Stack Developer & Founder at Devora Labs — Building modern digital experiences, scalable SaaS products, and developer-focused tools."
+  />
+</a>
+
 <p>
-<strong>Full-Stack Developer</strong> &nbsp;&middot;&nbsp; Founder, <strong>Devora Labs</strong> &nbsp;&middot;&nbsp; Santipur, West Bengal, India
+  Building modern digital experiences, scalable SaaS products, and developer-focused tools.
 </p>
 
 <p>
-<em>Building modern digital experiences, scalable SaaS products, and developer-focused tools.</em>
+  <sub>Santipur, West Bengal, India</sub>
 </p>
 
 <br />
 
-<!-- Social & Portfolio Links -->
+<!-- PRIMARY NAVIGATION & SOCIAL LINKS -->
 <p>
-<a href="https://github.com/Ripan-Pramanick" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub — Ripan-Pramanick" />
-</a>
-<a href="https://www.linkedin.com/in/ripan-pramanik" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn — Ripan Pramanick" />
-</a>
-<a href="https://ripanpramanik.vercel.app" target="_blank">
-<img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=6366F1" alt="Portfolio — ripanpramanik.vercel.app" />
-</a>
-<a href="mailto:Ripan-Pramanick@users.noreply.github.com">
-<img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=6366F1" alt="Email Ripan Pramanick" />
-</a>
+  <a href="https://ripanpramanik.vercel.app" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio — ripanpramanik.vercel.app" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Ripan-Pramanick" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=F0F6FC" alt="GitHub — Ripan-Pramanick" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/ripan-pramanik" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn — ripan-pramanik" />
+  </a>
+  &nbsp;
+  <a href="mailto:Ripan-Pramanick@users.noreply.github.com">
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=6366F1" alt="Email — Ripan-Pramanick@users.noreply.github.com" />
+  </a>
 </p>
+
+<br />
 
 </div>
 
-<br />
+---
 
-About Me
+### About
 
-I am a Full-Stack Developer based in Santipur, West Bengal, India, and the founder of Devora Labs. I design and engineer end-to-end web applications with a focus on clean architecture, responsive interfaces, and dependable developer tooling.
+I am a **Full-Stack Developer** and the founder of **Devora Labs**, focused on architecting clean, responsive web applications and practical software products from concept to production.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<strong>Core Engineering Focus</strong>
-<ul>
-<li><strong>Frontend Engineering:</strong> Building responsive, interactive UIs with React, Next.js, TypeScript, and Tailwind CSS.</li>
-<li><strong>Backend &amp; BaaS Architecture:</strong> Designing APIs and data workflows with Node.js, Express.js, and Supabase.</li>
-</ul>
-</td>
-<td width="50%" valign="top">
-<strong>Product &amp; Exploration</strong>
-<ul>
-<li><strong>Devora Labs:</strong> Shipping practical SaaS applications and browser-based developer tools.</li>
-<li><strong>Current Interests:</strong> AI-powered product workflows, edge-ready web architectures, and modern developer tooling.</li>
-</ul>
-</td>
-</tr>
-</table>
+- **End-to-End Product Engineering:** Designing intuitive, interactive frontend interfaces paired with reliable backend APIs and Backend-as-a-Service architectures.
+- **SaaS & Developer Tooling:** Building fast, utility-driven web applications with strong attention to performance, maintainability, and user experience.
+- **Modern Web & AI Exploration:** Continuously exploring AI-powered workflows and next-generation web technologies under **Devora Labs**.
 
-<br />
+---
 
-Technology Stack
+### Technology Stack
 
 <table>
-<tr>
-<td width="24%" valign="middle"><strong>Frontend Development</strong></td>
-<td width="76%">
-<img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
-<img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
-</td>
-</tr>
-<tr>
-<td width="24%" valign="middle"><strong>Backend Development</strong></td>
-<td width="76%">
-<img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express.js-161B22?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express.js" />
-<img src="https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
-</td>
-</tr>
-<tr>
-<td width="24%" valign="middle"><strong>Tools &amp; Platforms</strong></td>
-<td width="76%">
-<img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" />
-<img src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=6366F1" alt="Vercel" />
-</td>
-</tr>
+  <thead>
+    <tr>
+      <th align="left">Domain</th>
+      <th align="left">Core Technologies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Frontend Development</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
+        <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=38BDF8" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=38BDF8" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Backend Development</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=818CF8" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express.js-161B22?style=flat-square&logo=express&logoColor=818CF8" alt="Express.js" />
+        <img src="https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase&logoColor=818CF8" alt="Supabase" />
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Tools &amp; Platforms</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=E2E8F0" alt="Git" />
+        <img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=E2E8F0" alt="GitHub" />
+        <img src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=E2E8F0" alt="Vercel" />
+      </td>
+    </tr>
+  </tbody>
 </table>
 
-<br />
+---
 
-Featured Projects
+### Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>
-<a href="https://compressora.vercel.app" target="_blank">Compressora</a>
-</h3>
-<!-- Preview Placeholder: Replace with your own screenshot when ready:
-<a href="https://compressora.vercel.app" target="_blank">
-<img src="assets/compressora-preview.png" alt="Compressora application preview" width="100%" />
-</a>
--->
-<p>A privacy-first image and PDF processing toolkit.</p>
-<p><strong>Key Features</strong></p>
-<ul>
-<li>Image &amp; PDF Compression</li>
-<li>JPG to PDF &amp; PDF to JPG</li>
-<li>Merge PDF &amp; Split PDF</li>
-<li>Image Converter, Resizer &amp; Cropper</li>
-</ul>
-<p>
-<strong>Stack:</strong>
-<code>Next.js 15</code> &middot; <code>TypeScript</code> &middot; <code>Tailwind CSS</code> &middot; <code>Vercel</code>
-</p>
-<p>
-<a href="https://compressora.vercel.app" target="_blank">
-<img src="https://img.shields.io/badge/Live_Demo-0D1117?style=flat-square&logo=vercel&logoColor=38BDF8" alt="Compressora Live Demo" />
-</a>
-</p>
-</td>
-<td width="50%" valign="top">
-<h3>
-<a href="https://kaalchakraa.vercel.app" target="_blank">Kaal Chakra</a>
-</h3>
-<!-- Preview Placeholder: Replace with your own screenshot when ready:
-<a href="https://kaalchakraa.vercel.app" target="_blank">
-<img src="assets/kaal-chakra-preview.png" alt="Kaal Chakra application preview" width="100%" />
-</a>
--->
-<p>A full-stack interactive astrology platform.</p>
-<p><strong>Key Features</strong></p>
-<ul>
-<li>Birth Chart Generation &amp; Kundli Analysis</li>
-<li>Panchang &amp; Planetary Analysis</li>
-<li>Dasha Calculations</li>
-<li>User Dashboard &amp; PDF Report Generation</li>
-</ul>
-<p>
-<strong>Stack:</strong>
-<code>React</code> &middot; <code>Node.js</code> &middot; <code>Express.js</code> &middot; <code>Supabase</code> &middot; <code>PDF Generation</code>
-</p>
-<p>
-<a href="https://kaalchakraa.vercel.app" target="_blank">
-<img src="https://img.shields.io/badge/Live_Demo-0D1117?style=flat-square&logo=vercel&logoColor=6366F1" alt="Kaal Chakra Live Demo" />
-</a>
-</p>
-</td>
-</tr>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://compressora.vercel.app" target="_blank" rel="noopener noreferrer">Compressora ↗</a></h4>
+      <p><em>A privacy-first image and PDF processing toolkit.</em></p>
+      <!-- PREVIEW PLACEHOLDER: Uncomment below after adding your preview asset
+      <a href="https://compressora.vercel.app" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/compressora-preview.png" alt="Compressora Application Preview" width="100%" />
+      </a>
+      -->
+      <p><strong>Key Capabilities</strong></p>
+      <ul>
+        <li>Image &amp; PDF Compression</li>
+        <li>JPG to PDF &amp; PDF to JPG Conversion</li>
+        <li>Merge &amp; Split PDF Documents</li>
+        <li>Image Format Converter, Resizer &amp; Cropper</li>
+      </ul>
+      <p>
+        <code>Next.js 15</code> &nbsp;<code>TypeScript</code> &nbsp;<code>Tailwind CSS</code> &nbsp;<code>Vercel</code>
+      </p>
+      <p>
+        <a href="https://compressora.vercel.app" target="_blank" rel="noopener noreferrer"><strong>Live Application →</strong></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://kaalchakraa.vercel.app" target="_blank" rel="noopener noreferrer">Kaal Chakra ↗</a></h4>
+      <p><em>A full-stack interactive astrology platform.</em></p>
+      <!-- PREVIEW PLACEHOLDER: Uncomment below after adding your preview asset
+      <a href="https://kaalchakraa.vercel.app" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/kaalchakra-preview.png" alt="Kaal Chakra Application Preview" width="100%" />
+      </a>
+      -->
+      <p><strong>Key Capabilities</strong></p>
+      <ul>
+        <li>Birth Chart Generation &amp; Kundli Analysis</li>
+        <li>Panchang &amp; Planetary Analysis</li>
+        <li>Dasha Calculations</li>
+        <li>User Dashboard &amp; PDF Report Generation</li>
+      </ul>
+      <p>
+        <code>React</code> &nbsp;<code>Node.js</code> &nbsp;<code>Express.js</code> &nbsp;<code>Supabase</code> &nbsp;<code>PDF Generation</code>
+      </p>
+      <p>
+        <a href="https://kaalchakraa.vercel.app" target="_blank" rel="noopener noreferrer"><strong>Live Application →</strong></a>
+      </p>
+    </td>
+  </tr>
 </table>
 
-<br />
+---
 
-GitHub Analytics
+### GitHub Analytics
 
 <div align="center">
 
-<table>
-<tr>
-<td width="55%" align="center" valign="middle">
-<img
-src="https://github-readme-stats.vercel.app/api?username=Ripan-Pramanick&show_icons=true&bg_color=0D1117&title_color=38BDF8&icon_color=6366F1&text_color=C9D1D9&border_color=30363D&hide_border=false"
-alt="Ripan Pramanick's GitHub Stats"
-width="100%"
-/>
-</td>
-<td width="45%" align="center" valign="middle">
-<img
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ripan-Pramanick&layout=compact&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&border_color=30363D&hide_border=false"
-alt="Ripan Pramanick's Top Languages"
-width="100%"
-/>
-</td>
-</tr>
+<table width="100%">
+  <tr>
+    <td width="52%" align="center" valign="middle">
+      <img
+        src="https://github-readme-stats.vercel.app/api?username=Ripan-Pramanick&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=6366F1&text_color=E6EDF3&ring_color=38BDF8"
+        alt="Ripan Pramanick GitHub Statistics"
+        width="100%"
+      />
+    </td>
+    <td width="48%" align="center" valign="middle">
+      <img
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ripan-Pramanick&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E6EDF3"
+        alt="Ripan Pramanick Top Languages"
+        width="100%"
+      />
+    </td>
+  </tr>
+  <tr>
+    <td width="52%" align="center" valign="middle">
+      <img
+        src="https://streak-stats.demolab.com?user=Ripan-Pramanick&hide_border=true&background=0D1117&stroke=30363D&ring=38BDF8&fire=6366F1&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=38BDF8&sideLabels=8B949E&dates=8B949E"
+        alt="Ripan Pramanick GitHub Contribution Streak"
+        width="100%"
+      />
+    </td>
+    <td width="48%" align="center" valign="middle">
+      <img
+        src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ripan-Pramanick&theme=github_dark"
+        alt="Ripan Pramanick GitHub Profile Summary"
+        width="100%"
+      />
+    </td>
+  </tr>
 </table>
-
-<br />
-
-<img
-src="https://streak-stats.demolab.com?user=Ripan-Pramanick&background=0D1117&border=30363D&stroke=30363D&ring=38BDF8&fire=6366F1&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=38BDF8&sideLabels=8B949E&dates=8B949E"
-alt="Ripan Pramanick's GitHub Contribution Streak"
-width="495"
-/>
 
 </div>
 
-<br />
+---
 
-Contribution Activity
+### Contribution Activity
 
 <div align="center">
 
 <a href="https://github.com/Ripan-Pramanick">
-<img
-src="https://github-readme-activity-graph.vercel.app/graph?username=Ripan-Pramanick&bg_color=0D1117&color=38BDF8&line=6366F1&point=38BDF8&area=true&area_color=38BDF8&hide_border=true&custom_title=Contribution%20Graph"
-alt="Ripan Pramanick's GitHub Contribution Activity Graph"
-width="100%"
-/>
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Ripan-Pramanick&bg_color=0D1117&color=8B949E&line=38BDF8&point=6366F1&area=true&area_color=38BDF8&hide_border=false&border_color=30363D&custom_title=Contribution%20Activity"
+    alt="Ripan Pramanick GitHub Contribution Activity Graph"
+    width="100%"
+  />
 </a>
 
 </div>
 
-<br />
+---
 
 <div align="center">
 
-<img
-src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"
-alt="Developer Quote — Clean architecture and thoughtful engineering compound over time."
-/>
-
-<br /><br />
-
+<!-- DEVELOPER QUOTE (Descriptive alt text acts as native fallback if service is unavailable) -->
 <p>
-<strong>Devora Labs</strong> &mdash; Building modern SaaS applications, developer tools, and AI-powered products.
+  <img
+    src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"
+    alt="First, solve the problem. Then, write the code. — John Johnson"
+  />
+</p>
+
+<br />
+
+<!-- DEVORA LABS FOOTER -->
+<p>
+  <strong>Devora Labs</strong> — Building modern SaaS applications, developer tools, and AI-powered products.
 </p>
 
 <p>
-<a href="https://ripanpramanik.vercel.app" target="_blank">Portfolio</a>
-&nbsp;&middot;&nbsp;
-<a href="https://github.com/Ripan-Pramanick" target="_blank">GitHub</a>
-&nbsp;&middot;&nbsp;
-<a href="https://www.linkedin.com/in/ripan-pramanik" target="_blank">LinkedIn</a>
-&nbsp;&middot;&nbsp;
-<a href="mailto:Ripan-Pramanick@users.noreply.github.com">Email</a>
+  <a href="https://ripanpramanik.vercel.app">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Ripan-Pramanick">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/ripan-pramanik">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:Ripan-Pramanick@users.noreply.github.com">Email</a>
 </p>
 
 </div>
