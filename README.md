@@ -38,7 +38,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn — ripan-pramanik" />
   </a>
   &nbsp;
-  <a href="mailto:Ripan-Pramanick@users.noreply.github.com">
+  <a href="mailto:ripanpramanik01@gmail.com">
     <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=6366F1" alt="Email — Ripan-Pramanick@users.noreply.github.com" />
   </a>
 </p>
